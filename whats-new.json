@@ -1,28 +1,20 @@
 {
-  "release": "2026-11-07b",
-  "title": "File names you can tell apart, small screens that fit",
+  "release": "2026-11-26",
+  "title": "Chi installs on Windows, and Windows feels smoother",
   "items": [
     {
-      "icon": "file",
-      "text": "Long file names keep the part that tells them apart, like Vol 1 and Vol 2, wherever files are listed."
-    },
-    {
-      "icon": "video",
-      "text": "A video file shows a film icon, so a clip reads as a video before you open it."
+      "icon": "sparkles",
+      "text": "On Windows, Get Chi now installs Chi for you, right from MatterChat."
     },
     {
       "icon": "zap",
-      "text": "Pop-ups, file cards and tabs fit small windows and stay in view as you move with the keyboard."
-    },
-    {
-      "icon": "phone",
-      "text": "On iPhone and Android, voice control reaches more buttons by the words they show."
+      "text": "On Windows, typing and scrolling feel smoother."
     }
   ],
   "critical": false,
   "builds": {
-    "ios": 106,
-    "android": 140,
-    "desktop": "1.12.23"
+    "ios": null,
+    "android": null,
+    "desktop": "1.12.29"
   }
 }
